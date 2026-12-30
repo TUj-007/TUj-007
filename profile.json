@@ -1,12 +1,22 @@
+
 {
   "login": "TUj-007",
   "name": "Ujwal Tatavarthi",
   "greeting": "Yo, I'm",
   "avatar": "assets/avatar.png",
   "identity": [
-    { "label": "AI Engineer", "icon": "ui:cpu" },
-    { "label": "Machine Learning", "icon": "ui:brain-circuit" },
-    { "label": "Quantum Computing", "icon": "ui:atom" }
+    {
+      "label": "AI Engineer",
+      "icon": "ui:cpu"
+    },
+    {
+      "label": "Machine Learning",
+      "icon": "ui:brain-circuit"
+    },
+    {
+      "label": "Quantum Computing",
+      "icon": "ui:atom"
+    }
   ],
   "socials": [
     {
@@ -32,7 +42,6 @@
     }
   ],
   "about": {
-    
     "title": "About",
     "quote": "Creating Agentic AI, Scientific Computing, and Machine Learning products and also do Quantum Visualisation, Physics simulations",
     "lines": [
@@ -42,86 +51,179 @@
     ]
   },
   "stack": {
-   
     "title": "Technology stack",
-    "subtitle": "32 tools across 8 domains",
     "categories": [
       {
         "title": "Programming Languages",
         "items": [
-          { "label": "Python", "icon": "brand:siPython" },
-          { "label": "SQL", "icon": "custom:sql" },
-          { "label": "Java", "icon": "brand:siOpenjdk" },
-          { "label": "C++", "icon": "brand:siCplusplus" }
+          {
+            "label": "Python",
+            "icon": "brand:siPython"
+          },
+          {
+            "label": "SQL",
+            "icon": "custom:sql"
+          },
+          {
+            "label": "Java",
+            "icon": "brand:siOpenjdk"
+          },
+          {
+            "label": "C++",
+            "icon": "brand:siCplusplus"
+          }
         ]
       },
       {
         "title": "AI and Machine Learning",
         "items": [
-          { "label": "PyTorch", "icon": "brand:siPytorch" },
-          { "label": "Scikit-learn", "icon": "brand:siScikitlearn" },
-          { "label": "Transformers", "icon": "brand:siHuggingface" },
-          { "label": "Ollama", "icon": "brand:siOllama" },
-          { "label": "LangChain", "icon": "brand:siLangchain" },
-          { "label": "RAG", "icon": "custom:rag" }
+          {
+            "label": "PyTorch",
+            "icon": "brand:siPytorch"
+          },
+          {
+            "label": "Scikit-learn",
+            "icon": "brand:siScikitlearn"
+          },
+          {
+            "label": "Transformers",
+            "icon": "brand:siHuggingface"
+          },
+          {
+            "label": "Ollama",
+            "icon": "brand:siOllama"
+          },
+          {
+            "label": "LangChain",
+            "icon": "brand:siLangchain"
+          },
+          {
+            "label": "RAG",
+            "icon": "custom:rag"
+          }
         ]
       },
       {
         "title": "Computer Vision",
         "items": [
-          { "label": "YOLO", "icon": "brand:siYolo" },
-          { "label": "OpenCV", "icon": "brand:siOpencv" },
-          { "label": "Roboflow", "icon": "brand:siRoboflow" }
+          {
+            "label": "YOLO",
+            "icon": "brand:siYolo"
+          },
+          {
+            "label": "OpenCV",
+            "icon": "brand:siOpencv"
+          },
+          {
+            "label": "Roboflow",
+            "icon": "brand:siRoboflow"
+          }
         ]
       },
       {
         "title": "Scientific Computing and Data Science",
         "items": [
-          { "label": "NumPy", "icon": "brand:siNumpy" },
-          { "label": "Pandas", "icon": "brand:siPandas" },
-          { "label": "SciPy", "icon": "brand:siScipy" },
-          { "label": "Matplotlib", "icon": "custom:matplotlib" }
+          {
+            "label": "NumPy",
+            "icon": "brand:siNumpy"
+          },
+          {
+            "label": "Pandas",
+            "icon": "brand:siPandas"
+          },
+          {
+            "label": "SciPy",
+            "icon": "brand:siScipy"
+          },
+          {
+            "label": "Matplotlib",
+            "icon": "custom:matplotlib"
+          }
         ]
       },
       {
         "title": "Web Development and Backend",
         "items": [
-          { "label": "React", "icon": "brand:siReact" },
-          { "label": "JavaScript", "icon": "brand:siJavascript" },
-          { "label": "HTML5", "icon": "brand:siHtml5" },
-          { "label": "CSS", "icon": "brand:siCss" },
-          { "label": "FastAPI", "icon": "brand:siFastapi" },
-          { "label": "Flask", "icon": "brand:siFlask" },
-          { "label": "Streamlit", "icon": "brand:siStreamlit" },
-          { "label": "MongoDB", "icon": "brand:siMongodb" }
+          {
+            "label": "React",
+            "icon": "brand:siReact"
+          },
+          {
+            "label": "JavaScript",
+            "icon": "brand:siJavascript"
+          },
+          {
+            "label": "HTML5",
+            "icon": "brand:siHtml5"
+          },
+          {
+            "label": "CSS",
+            "icon": "brand:siCss"
+          },
+          {
+            "label": "FastAPI",
+            "icon": "brand:siFastapi"
+          },
+          {
+            "label": "Flask",
+            "icon": "brand:siFlask"
+          },
+          {
+            "label": "Streamlit",
+            "icon": "brand:siStreamlit"
+          },
+          {
+            "label": "MongoDB",
+            "icon": "brand:siMongodb"
+          }
         ]
       },
       {
         "title": "Quantum Computing",
         "items": [
-          { "label": "Qiskit", "icon": "brand:siQiskit" }
+          {
+            "label": "Qiskit",
+            "icon": "brand:siQiskit"
+          }
         ]
       },
       {
         "title": "Robotics and Hardware",
         "items": [
-          { "label": "ROS2", "icon": "brand:siRos" },
-          { "label": "Raspberry Pi", "icon": "brand:siRaspberrypi" },
-          { "label": "Arduino", "icon": "brand:siArduino" },
-          { "label": "ESP32", "icon": "brand:siEspressif" }
+          {
+            "label": "ROS2",
+            "icon": "brand:siRos"
+          },
+          {
+            "label": "Raspberry Pi",
+            "icon": "brand:siRaspberrypi"
+          },
+          {
+            "label": "Arduino",
+            "icon": "brand:siArduino"
+          },
+          {
+            "label": "ESP32",
+            "icon": "brand:siEspressif"
+          }
         ]
       },
       {
         "title": "Development Tools",
         "items": [
-          { "label": "Git", "icon": "brand:siGit" },
-          { "label": "Linux", "icon": "brand:siLinux" }
+          {
+            "label": "Git",
+            "icon": "brand:siGit"
+          },
+          {
+            "label": "Linux",
+            "icon": "brand:siLinux"
+          }
         ]
       }
     ]
   },
   "projects": {
-    
     "title": "Featured projects",
     "items": [
       {
@@ -154,29 +256,38 @@
     ]
   },
   "stats": {
-    
     "title": "GitHub activity",
-    "badge": "Public data · official GitHub API",
     "primary": {
       "label": "Contributions",
       "sublabel": "last 12 months"
     },
     "tiles": [
-      { "id": "ownedPublicRepos", "label": "Owned public repos", "sublabel": "non-fork", "icon": "ui:folder-git-2" },
-      { "id": "stars", "label": "Stars earned", "sublabel": "owned public repos", "icon": "ui:star" },
-      { "id": "followers", "label": "Followers", "sublabel": "GitHub network", "icon": "ui:users" }
+      {
+        "id": "ownedPublicRepos",
+        "label": "Owned public repos",
+        "sublabel": "non-fork",
+        "icon": "ui:folder-git-2"
+      },
+      {
+        "id": "stars",
+        "label": "Stars earned",
+        "sublabel": "owned public repos",
+        "icon": "ui:star"
+      },
+      {
+        "id": "followers",
+        "label": "Followers",
+        "sublabel": "GitHub network",
+        "icon": "ui:users"
+      }
     ]
   },
   "languages": {
-    
     "title": "Top programming languages",
-    "badge": "By bytes · non-fork public repos",
     "empty": "No language data in public non-fork repositories yet."
   },
   "streak": {
-   
     "title": "Contribution streak",
-    "badge": "Last 12 months",
     "current": {
       "label": "Current streak",
       "sublabel": "Active today or through yesterday",
@@ -187,13 +298,10 @@
       "sublabel": "Within the 12-month window",
       "icon": "ui:trophy"
     },
-    "unit": "days",
-   
+    "unit": "days"
   },
   "contributions": {
-    
     "title": "Contribution graph",
-    "badge": "Last 12 months · official GitHub calendar",
     "legendLess": "Less",
     "legendMore": "More",
     "summary": "contributions",
