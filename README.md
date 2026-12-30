@@ -40,13 +40,13 @@
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=df24e627">
-<img src="assets/stats-light.svg?v=df24e627" width="100%" alt="GitHub activity dashboard — contributions, owned public repositories, stars and followers">
+<source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=48d6c446">
+<img src="assets/stats-light.svg?v=48d6c446" width="100%" alt="GitHub activity dashboard — contributions, owned public repositories, stars and followers">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=5d75268d">
-<img src="assets/languages-light.svg?v=5d75268d" width="100%" alt="Top programming languages by bytes in owned, non-fork, public repositories">
+<source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=2d5c2f6d">
+<img src="assets/languages-light.svg?v=2d5c2f6d" width="100%" alt="Top programming languages by bytes in owned, non-fork, public repositories">
 </picture>
 
 <picture>
@@ -60,8 +60,8 @@
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=38c8458c">
-<img src="assets/contributions-light.svg?v=38c8458c" width="100%" alt="Contribution graph for the last 12 months with an animated Pac-Man arcade overlay">
+<source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=7473dcdf">
+<img src="assets/contributions-light.svg?v=7473dcdf" width="100%" alt="Contribution graph for the last 12 months with an animated Pac-Man arcade overlay">
 </picture>
 
 <picture>

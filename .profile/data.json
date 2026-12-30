@@ -1,7 +1,7 @@
 {
   "login": "TUj-007",
   "name": "Ujwal Tatavarthi",
-  "source": "github-public-calendar",
+  "source": "github-graphql",
   "calendar": {
     "start": "2025-12-28",
     "end": "2026-12-30",
@@ -2053,7 +2053,7 @@
           },
           {
             "date": "2026-12-30",
-            "count": 3,
+            "count": 4,
             "weekday": 3
           }
         ]
@@ -2064,33 +2064,38 @@
     "ownedPublicRepos": 2,
     "stars": 0,
     "followers": 5,
-    "contributions12mo": 91,
+    "contributions12mo": 92,
     "activeDays": 36,
     "currentStreak": 1,
     "longestStreak": 5
   },
   "languages": {
-    "totalBytes": 131402,
+    "totalBytes": 256700,
     "items": [
+      {
+        "name": "JavaScript",
+        "bytes": 125298,
+        "percent": 48.81106349824698
+      },
       {
         "name": "Python",
         "bytes": 112875,
-        "percent": 85.90051901797537
+        "percent": 43.97156213478769
       },
       {
         "name": "C++",
         "bytes": 8845,
-        "percent": 6.731252187942345
+        "percent": 3.4456564082586674
       },
       {
         "name": "HTML",
         "bytes": 6995,
-        "percent": 5.323358852985495
+        "percent": 2.7249707830151926
       },
       {
         "name": "C",
         "bytes": 2687,
-        "percent": 2.044869941096787
+        "percent": 1.0467471756914686
       }
     ],
     "other": null
@@ -2104,7 +2109,7 @@
     {
       "name": "TUj-007",
       "stars": 0,
-      "language": null
+      "language": "JavaScript"
     }
   ]
 }
