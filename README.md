@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=df8941d2">
-<img src="assets/hero-light.svg?v=df8941d2" width="100%" alt="Ujwal Tatavarthi — AI Engineer, Machine Learning, Quantum Computing">
+<source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=59188bd0">
+<img src="assets/hero-light.svg?v=59188bd0" width="100%" alt="Ujwal Tatavarthi — AI Engineer, Machine Learning, Quantum Computing">
 </picture>
 
 <a href="https://github.com/TUj-007"><picture>
@@ -17,13 +17,13 @@
 </picture></a>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=9169ee8c">
-<img src="assets/about-light.svg?v=9169ee8c" width="100%" alt="About Ujwal Tatavarthi — what I build">
+<source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=aa1cb04d">
+<img src="assets/about-light.svg?v=aa1cb04d" width="100%" alt="About Ujwal Tatavarthi — what I build">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=163844a3">
-<img src="assets/stack-light.svg?v=163844a3" width="100%" alt="Technology stack — 32 tools across 8 domains">
+<source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=5cad7735">
+<img src="assets/stack-light.svg?v=5cad7735" width="100%" alt="Technology stack — 32 tools across 8 domains">
 </picture>
 
 <picture>
@@ -40,23 +40,23 @@
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=16c0c002">
-<img src="assets/stats-light.svg?v=16c0c002" width="100%" alt="GitHub activity dashboard — contributions, owned public repositories, stars and followers">
+<source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=169404d5">
+<img src="assets/stats-light.svg?v=169404d5" width="100%" alt="GitHub activity dashboard — contributions, owned public repositories, stars and followers">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=2d5c2f6d">
-<img src="assets/languages-light.svg?v=2d5c2f6d" width="100%" alt="Top programming languages by bytes in owned, non-fork, public repositories">
+<source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=63513615">
+<img src="assets/languages-light.svg?v=63513615" width="100%" alt="Top programming languages by bytes in owned, non-fork, public repositories">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=41c133e1">
-<img src="assets/streak-light.svg?v=41c133e1" width="100%" alt="Contribution streak for the last 12 months">
+<source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=5fe1f469">
+<img src="assets/streak-light.svg?v=5fe1f469" width="100%" alt="Contribution streak for the last 12 months">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=68d10978">
-<img src="assets/contributions-light.svg?v=68d10978" width="100%" alt="Contribution graph for the last 12 months with an animated Pac-Man arcade overlay">
+<source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=c5ee1978">
+<img src="assets/contributions-light.svg?v=c5ee1978" width="100%" alt="Contribution graph for the last 12 months with an animated Pac-Man arcade overlay">
 </picture>
 
 <picture>
