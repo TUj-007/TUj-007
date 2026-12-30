@@ -559,7 +559,7 @@ check('snapshot source is an official GitHub source', /^github-/.test(snapshot.s
         check(`languages-${t}: ${item.name} label and ${formatPercent(item.percent)} percent rendered`, hasText(langsSvg, item.name) && hasText(langsSvg, formatPercent(item.percent)));
       }
       if (langs.other) check(`languages-${t}: Other bucket rendered`, hasText(langsSvg, 'Other'));
-      check(`languages-${t}: scope badge mentions non-fork public repos`, /non-fork public repos/.test(langsSvg));
+      check(`languages-${t}: repository scope is documented`, /non-fork, public repositories/.test(langsSvg));
     }
 
     const streakSvg = assets.get(`streak-${t}`);
