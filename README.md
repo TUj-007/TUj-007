@@ -40,8 +40,8 @@
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=48d6c446">
-<img src="assets/stats-light.svg?v=48d6c446" width="100%" alt="GitHub activity dashboard — contributions, owned public repositories, stars and followers">
+<source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=16c0c002">
+<img src="assets/stats-light.svg?v=16c0c002" width="100%" alt="GitHub activity dashboard — contributions, owned public repositories, stars and followers">
 </picture>
 
 <picture>
@@ -55,8 +55,8 @@
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=7473dcdf">
-<img src="assets/contributions-light.svg?v=7473dcdf" width="100%" alt="Contribution graph for the last 12 months with an animated Pac-Man arcade overlay">
+<source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=68d10978">
+<img src="assets/contributions-light.svg?v=68d10978" width="100%" alt="Contribution graph for the last 12 months with an animated Pac-Man arcade overlay">
 </picture>
 
 <picture>
