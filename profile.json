@@ -1,0 +1,290 @@
+{
+  "login": "TUj-007",
+  "name": "Ujwal Tatavarthi",
+  "greeting": "Hello, I'm",
+  "avatar": "assets/avatar.png",
+  "identity": [
+    { "label": "AI Engineer", "icon": "ui:cpu" },
+    { "label": "Machine Learning", "icon": "ui:brain-circuit" },
+    { "label": "Quantum Computing", "icon": "ui:atom" }
+  ],
+  "socials": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "TUj-007",
+      "url": "https://github.com/TUj-007",
+      "icon": "brand:siGithub"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "ujwal-tatavarthi",
+      "url": "https://www.linkedin.com/in/ujwal-tatavarthi/",
+      "icon": "brand:customLinkedin"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "ujwal.tatavarthi@gmail.com",
+      "url": "mailto:ujwal.tatavarthi@gmail.com",
+      "icon": "brand:siGmail"
+    }
+  ],
+  "about": {
+    "eyebrow": "ABOUT / 01",
+    "title": "About",
+    "quote": "Creating Agentic AI, Scientific Computing, and Machine Learning products and also do Quantum Visualisation, Physics simulations",
+    "lines": [
+      "Creating Agentic AI, Scientific Computing,",
+      "and Machine Learning products and also do",
+      "Quantum Visualisation, Physics simulations"
+    ],
+    "education": {
+      "label": "Currently pursuing",
+      "degree": "B.Tech in Artificial Intelligence and Data Science",
+      "specialization": "Specialization in Quantum Technologies",
+      "institution": "Amrita Vishwa Vidyapeetham",
+      "graduation": "Expected graduation · 2029"
+    }
+  },
+  "stack": {
+    "eyebrow": "TOOLKIT / 02",
+    "title": "Technology stack",
+    "subtitle": "32 tools across 8 domains",
+    "categories": [
+      {
+        "title": "Programming Languages",
+        "items": [
+          { "label": "Python", "icon": "brand:siPython" },
+          { "label": "SQL", "icon": "custom:sql" },
+          { "label": "Java", "icon": "brand:siOpenjdk" },
+          { "label": "C++", "icon": "brand:siCplusplus" }
+        ]
+      },
+      {
+        "title": "AI and Machine Learning",
+        "items": [
+          { "label": "PyTorch", "icon": "brand:siPytorch" },
+          { "label": "Scikit-learn", "icon": "brand:siScikitlearn" },
+          { "label": "Transformers", "icon": "brand:siHuggingface" },
+          { "label": "Ollama", "icon": "brand:siOllama" },
+          { "label": "LangChain", "icon": "brand:siLangchain" },
+          { "label": "RAG", "icon": "custom:rag" }
+        ]
+      },
+      {
+        "title": "Computer Vision",
+        "items": [
+          { "label": "YOLO", "icon": "brand:siYolo" },
+          { "label": "OpenCV", "icon": "brand:siOpencv" },
+          { "label": "Roboflow", "icon": "brand:siRoboflow" }
+        ]
+      },
+      {
+        "title": "Scientific Computing and Data Science",
+        "items": [
+          { "label": "NumPy", "icon": "brand:siNumpy" },
+          { "label": "Pandas", "icon": "brand:siPandas" },
+          { "label": "SciPy", "icon": "brand:siScipy" },
+          { "label": "Matplotlib", "icon": "custom:matplotlib" }
+        ]
+      },
+      {
+        "title": "Web Development and Backend",
+        "items": [
+          { "label": "React", "icon": "brand:siReact" },
+          { "label": "JavaScript", "icon": "brand:siJavascript" },
+          { "label": "HTML5", "icon": "brand:siHtml5" },
+          { "label": "CSS", "icon": "brand:siCss" },
+          { "label": "FastAPI", "icon": "brand:siFastapi" },
+          { "label": "Flask", "icon": "brand:siFlask" },
+          { "label": "Streamlit", "icon": "brand:siStreamlit" },
+          { "label": "MongoDB", "icon": "brand:siMongodb" }
+        ]
+      },
+      {
+        "title": "Quantum Computing",
+        "items": [
+          { "label": "Qiskit", "icon": "brand:siQiskit" }
+        ]
+      },
+      {
+        "title": "Robotics and Hardware",
+        "items": [
+          { "label": "ROS2", "icon": "brand:siRos" },
+          { "label": "Raspberry Pi", "icon": "brand:siRaspberrypi" },
+          { "label": "Arduino", "icon": "brand:siArduino" },
+          { "label": "ESP32", "icon": "brand:siEspressif" }
+        ]
+      },
+      {
+        "title": "Development Tools",
+        "items": [
+          { "label": "Git", "icon": "brand:siGit" },
+          { "label": "Linux", "icon": "brand:siLinux" }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "SELECTED WORK / 03",
+    "title": "Featured projects",
+    "privateLabel": "Private · Coming soon",
+    "publicLabel": "Public · View repository",
+    "items": [
+      {
+        "id": "openquantumn",
+        "title": "OpenQuantumn",
+        "eyebrow": "SELECTED PROJECT 01",
+        "repository": "TUj-007/OpenQuantumn",
+        "private": true,
+        "linkEnabled": false,
+        "accent": "electric",
+        "motif": "orbit"
+      },
+      {
+        "id": "vicsek-jeffery-koopman",
+        "title": "Vicsek-Jeffery-Koopman",
+        "eyebrow": "SELECTED PROJECT 02",
+        "repository": "TUj-007/Vicsek-Jeffery-Koopman",
+        "private": true,
+        "linkEnabled": false,
+        "accent": "indigo",
+        "motif": "flow"
+      },
+      {
+        "id": "multi-agent-paper-review-system",
+        "title": "Multi-Agent-Paper-Review-System",
+        "eyebrow": "SELECTED PROJECT 03",
+        "repository": "TUj-007/Multi-Agent-Paper-Review-System",
+        "private": true,
+        "linkEnabled": false,
+        "accent": "violet",
+        "motif": "network"
+      }
+    ]
+  },
+  "stats": {
+    "eyebrow": "GITHUB SIGNAL / LIVE",
+    "title": "GitHub activity",
+    "badge": "Public data · official GitHub API",
+    "primary": {
+      "label": "Contributions",
+      "sublabel": "last 12 months"
+    },
+    "tiles": [
+      { "id": "ownedPublicRepos", "label": "Owned public repos", "sublabel": "non-fork", "icon": "ui:folder-git-2" },
+      { "id": "stars", "label": "Stars earned", "sublabel": "owned public repos", "icon": "ui:star" },
+      { "id": "followers", "label": "Followers", "sublabel": "GitHub network", "icon": "ui:users" }
+    ]
+  },
+  "languages": {
+    "eyebrow": "LANGUAGES / LIVE",
+    "title": "Top programming languages",
+    "badge": "By bytes · non-fork public repos",
+    "empty": "No language data in public non-fork repositories yet."
+  },
+  "streak": {
+    "eyebrow": "STREAK / LIVE",
+    "title": "Contribution streak",
+    "badge": "Last 12 months",
+    "current": {
+      "label": "Current streak",
+      "sublabel": "Active today or through yesterday",
+      "icon": "ui:flame"
+    },
+    "longest": {
+      "label": "Longest streak",
+      "sublabel": "Within the 12-month window",
+      "icon": "ui:trophy"
+    },
+    "unit": "days",
+    "note": "Current day stays open until it ends · window"
+  },
+  "trophies": {
+    "eyebrow": "TROPHIES / PUBLIC METRICS",
+    "title": "Milestone cabinet",
+    "badge": "Thresholds from public GitHub data",
+    "items": [
+      { "id": "first-repo", "name": "First Repo", "metric": "ownedPublicRepos", "threshold": 1, "criterion": "1+ owned public repo" },
+      { "id": "repo-builder", "name": "Repo Builder", "metric": "ownedPublicRepos", "threshold": 5, "criterion": "5+ owned public repos" },
+      { "id": "contributor", "name": "Contributor", "metric": "contributions12mo", "threshold": 50, "criterion": "50+ contributions / 12 mo" },
+      { "id": "streak-starter", "name": "Streak Starter", "metric": "longestStreak", "threshold": 7, "criterion": "7-day longest streak" },
+      { "id": "streak-master", "name": "Streak Master", "metric": "longestStreak", "threshold": 30, "criterion": "30-day longest streak" },
+      { "id": "connected", "name": "Connected", "metric": "followers", "threshold": 5, "criterion": "5+ followers" },
+      { "id": "first-star", "name": "First Star", "metric": "stars", "threshold": 1, "criterion": "1+ star earned" },
+      { "id": "stargazer", "name": "Stargazer", "metric": "stars", "threshold": 10, "criterion": "10+ stars earned" }
+    ]
+  },
+  "contributions": {
+    "eyebrow": "CONTRIBUTIONS / LIVE",
+    "title": "Contribution graph",
+    "badge": "Last 12 months · official GitHub calendar",
+    "legendLess": "Less",
+    "legendMore": "More",
+    "summary": "contributions",
+    "activeLabel": "active days"
+  },
+  "footer": {
+    "note": "Built with curiosity, shipped with care"
+  },
+  "buttons": [
+    {
+      "id": "contact",
+      "label": "Get in touch",
+      "sublabel": "ujwal.tatavarthi@gmail.com",
+      "url": "mailto:ujwal.tatavarthi@gmail.com",
+      "icon": "brand:siGmail",
+      "style": "filled"
+    },
+    {
+      "id": "repositories",
+      "label": "All repositories",
+      "sublabel": "github.com/TUj-007",
+      "url": "https://github.com/TUj-007?tab=repositories",
+      "icon": "brand:customGithub",
+      "style": "outline"
+    }
+  ],
+  "theme": {
+    "dark": {
+      "canvas": "#060D1A",
+      "surface": "#0B1629",
+      "surface2": "#081326",
+      "raised": "#10213B",
+      "raised2": "#142945",
+      "border": "#1D3658",
+      "borderSoft": "#152A48",
+      "text": "#EAF2FF",
+      "muted": "#94A9C9",
+      "faint": "#5F7698",
+      "primary": "#2F8CFF",
+      "cyan": "#4BC8FF",
+      "indigo": "#5B6CFF",
+      "violet": "#9B7BFF",
+      "onAccent": "#061124",
+      "grid": "#1B3559",
+      "track": "#13263F"
+    },
+    "light": {
+      "canvas": "#F5F8FD",
+      "surface": "#FFFFFF",
+      "surface2": "#F4F8FE",
+      "raised": "#EAF1FB",
+      "raised2": "#DFEAF9",
+      "border": "#C9D8EE",
+      "borderSoft": "#DCE7F6",
+      "text": "#0A1930",
+      "muted": "#536A88",
+      "faint": "#7C90AC",
+      "primary": "#1463E6",
+      "cyan": "#0787B5",
+      "indigo": "#4655D8",
+      "violet": "#7546D1",
+      "onAccent": "#FFFFFF",
+      "grid": "#D4E0F1",
+      "track": "#E7EEF8"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "tuj-007-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generated GitHub profile for Ujwal Tatavarthi (TUj-007)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:offline": "node scripts/build.mjs --offline",
+    "validate": "node scripts/validate.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "@fontsource-variable/space-grotesk": "^6.0.1",
+    "fast-xml-parser": "^5.12.2",
+    "lucide-static": "^1.96.0",
+    "sharp": "^0.35.6",
+    "simple-icons": "^16.42.0",
+    "subset-font": "^2.10.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

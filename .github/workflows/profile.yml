@@ -1,0 +1,63 @@
+name: Update GitHub profile
+
+on:
+  schedule:
+    # Daily at 01:17 UTC (low-traffic window) so contributions/streaks stay fresh.
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'profile.json'
+      - 'scripts/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/profile.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-github-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh-profile:
+    # Never build from untrusted forks/PR code; only the profile owner repository runs this.
+    if: github.repository == 'TUj-007/TUj-007'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build profile SVGs and README from live public GitHub data
+        run: npm run build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CI: 'true'
+
+      - name: Validate generated assets, README, data and privacy rules
+        run: npm run validate
+
+      - name: Commit and push only when generated files changed
+        shell: bash
+        run: |
+          if [ -z "$(git status --porcelain -- README.md assets .profile/data.json)" ]; then
+            echo "No profile changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets .profile/data.json
+          git commit -m "chore: refresh generated GitHub profile"
+          git push
