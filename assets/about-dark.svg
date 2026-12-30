@@ -37,11 +37,10 @@ text{font-family:'Inter',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-s
 <circle cx="806" cy="44" r="92" fill="none" stroke="rgba(155,123,255,0.1)" stroke-width="1"/>
 </g>
 </g>
-<text x="31" y="155" font-size="108" font-weight="600" fill="rgba(47,140,255,0.34)" class="display">“</text>
+<text x="31" y="142" font-size="108" font-weight="600" fill="rgba(47,140,255,0.34)" class="display">“</text>
 <g class="rise" style="animation-delay:.08s">
-<text x="32" y="62" font-size="10.5" font-weight="700" fill="#2F8CFF" letter-spacing="1.7">ABOUT / 01</text>
-<text x="32" y="92" font-size="28" font-weight="600" fill="#EAF2FF" class="display" letter-spacing="-0.5">About</text>
+<text x="32" y="77" font-size="28" font-weight="600" fill="#EAF2FF" class="display" letter-spacing="-0.5">About</text>
 </g>
-<g class="rise" style="animation-delay:.16s"><text x="76" y="137" font-size="26.5" font-weight="500" fill="#EAF2FF" class="display" letter-spacing="-0.3"><tspan x="76" dy="0">Creating <tspan fill="#2F8CFF" font-weight="600">Agentic AI</tspan>, Scientific Computing,</tspan><tspan x="76" dy="38">and Machine Learning products and also do</tspan><tspan x="76" dy="38"><tspan fill="#9B7BFF" font-weight="600">Quantum Visualisation</tspan>, Physics simulations</tspan></text></g>
+<g class="rise" style="animation-delay:.16s"><text x="76" y="124" font-size="26.5" font-weight="500" fill="#EAF2FF" class="display" letter-spacing="-0.3"><tspan x="76" dy="0">Creating <tspan fill="#2F8CFF" font-weight="600">Agentic AI</tspan>, Scientific Computing,</tspan><tspan x="76" dy="38">and Machine Learning products and also do</tspan><tspan x="76" dy="38"><tspan fill="#9B7BFF" font-weight="600">Quantum Visualisation</tspan>, Physics simulations</tspan></text></g>
 <g class="twinkle" style="animation-delay:1.2s"><path class="twinkle" d="M752 111 C753.26 116.74 753.26 116.74 759 118 C753.26 119.26 753.26 119.26 752 125 C750.74 119.26 750.74 119.26 745 118 C750.74 116.74 750.74 116.74 752 111Z" fill="#4BC8FF" opacity="0.65"/></g>
 </svg>

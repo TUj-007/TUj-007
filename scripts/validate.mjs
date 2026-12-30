@@ -70,6 +70,23 @@ const EXPECTED_ABOUT =
 
 const EXPECTED_IDENTITY = ['AI Engineer', 'Machine Learning', 'Quantum Computing'];
 
+const REMOVED_SECTION_LABELS = [
+  'ABOUT / 01',
+  'TOOLKIT / 02',
+  'SELECTED WORK / 03',
+  'GITHUB SIGNAL / LIVE',
+  'LANGUAGES / LIVE',
+  'STREAK / LIVE',
+  'CONTRIBUTIONS / LIVE',
+  'Public data · official GitHub API',
+  'By bytes · non-fork public repos',
+  'Last 12 months',
+  'Last 12 months · official GitHub calendar',
+  '32 tools across 8 domains',
+];
+
+const SECTION_ASSET_NAMES = ['about', 'stack', 'stats', 'languages', 'streak', 'contributions'];
+
 const EXPECTED_STACK = [
   ['Programming Languages', ['Python', 'SQL', 'Java', 'C++']],
   ['AI and Machine Learning', ['PyTorch', 'Scikit-learn', 'Transformers', 'Ollama', 'LangChain', 'RAG']],
@@ -143,6 +160,15 @@ const MAX_TOTAL_BYTES = 3 * 1024 * 1024;
 const config = JSON.parse(read('profile.json'));
 const snapshot = JSON.parse(read('.profile/data.json'));
 const readme = read('README.md');
+const sectionConfigs = [
+  config.about,
+  config.stack,
+  config.projects,
+  config.stats,
+  config.languages,
+  config.streak,
+  config.contributions,
+];
 const assets = new Map();
 for (const name of allAssetNames(config)) {
   for (const themeName of ['light', 'dark']) {
@@ -176,6 +202,11 @@ check('about quote matches the exact supplied sentence', config.about.quote === 
 check('about rendered lines rebuild the exact sentence', config.about.lines.join(' ') === EXPECTED_ABOUT);
 check('about has no education strip block', !('education' in config.about));
 check('trophies section is removed from config', !('trophies' in config));
+check(
+  'profile sections have no eyebrow or badge config',
+  sectionConfigs.every((section) => !('eyebrow' in section) && !('badge' in section)),
+);
+check('stack has no subtitle config', !('subtitle' in config.stack));
 check(
   'theme tokens match the specified dark/light values',
   Object.entries(EXPECTED_THEME).every(([themeName, expected]) =>
@@ -437,6 +468,13 @@ group('content');
 
     const about = assets.get(`about-${t}`);
     check(`about-${t}: exact About sentence present as visible text`, flattenVisibleText(about).includes(EXPECTED_ABOUT));
+    for (const name of SECTION_ASSET_NAMES) {
+      const svg = assets.get(`${name}-${t}`);
+      check(
+        `${name}-${t}: removed section labels are absent`,
+        REMOVED_SECTION_LABELS.every((label) => !hasText(svg, label)),
+      );
+    }
     check(
       `about-${t}: education strip is not rendered`,
       !flattenVisibleText(about).includes('B.Tech in Artificial Intelligence') &&
@@ -447,6 +485,15 @@ group('content');
 
   // Projects: private cards
   for (const project of config.projects.items) {
+    for (const t of ['light', 'dark']) {
+      const svg = assets.get(`project-${project.id}-${t}`);
+      const width = project.motif === 'network' ? 840 : 412;
+      check(
+        `project-${project.id}-${t}: no top gradient bar`,
+        !svg.includes(`id="project-${project.id}-line"`) &&
+          !svg.includes(`x="0" y="0" width="${width}" height="3"`),
+      );
+    }
     const isPrivate = project.private || !project.linkEnabled;
     if (!isPrivate) continue;
     for (const t of ['light', 'dark']) {
@@ -559,7 +606,6 @@ check('snapshot source is an official GitHub source', /^github-/.test(snapshot.s
         check(`languages-${t}: ${item.name} label and ${formatPercent(item.percent)} percent rendered`, hasText(langsSvg, item.name) && hasText(langsSvg, formatPercent(item.percent)));
       }
       if (langs.other) check(`languages-${t}: Other bucket rendered`, hasText(langsSvg, 'Other'));
-      check(`languages-${t}: scope badge mentions non-fork public repos`, /non-fork public repos/.test(langsSvg));
     }
 
     const streakSvg = assets.get(`streak-${t}`);

@@ -32,7 +32,6 @@
     }
   ],
   "about": {
-    "eyebrow": "ABOUT / 01",
     "title": "About",
     "quote": "Creating Agentic AI, Scientific Computing, and Machine Learning products and also do Quantum Visualisation, Physics simulations",
     "lines": [
@@ -42,9 +41,7 @@
     ]
   },
   "stack": {
-    "eyebrow": "TOOLKIT / 02",
     "title": "Technology stack",
-    "subtitle": "32 tools across 8 domains",
     "categories": [
       {
         "title": "Programming Languages",
@@ -121,7 +118,6 @@
     ]
   },
   "projects": {
-    "eyebrow": "SELECTED WORK / 03",
     "title": "Featured projects",
     "items": [
       {
@@ -154,9 +150,7 @@
     ]
   },
   "stats": {
-    "eyebrow": "GITHUB SIGNAL / LIVE",
     "title": "GitHub activity",
-    "badge": "Public data · official GitHub API",
     "primary": {
       "label": "Contributions",
       "sublabel": "last 12 months"
@@ -168,15 +162,11 @@
     ]
   },
   "languages": {
-    "eyebrow": "LANGUAGES / LIVE",
     "title": "Top programming languages",
-    "badge": "By bytes · non-fork public repos",
     "empty": "No language data in public non-fork repositories yet."
   },
   "streak": {
-    "eyebrow": "STREAK / LIVE",
     "title": "Contribution streak",
-    "badge": "Last 12 months",
     "current": {
       "label": "Current streak",
       "sublabel": "Active today or through yesterday",
@@ -191,9 +181,7 @@
     "note": "Current day stays open until it ends · window"
   },
   "contributions": {
-    "eyebrow": "CONTRIBUTIONS / LIVE",
     "title": "Contribution graph",
-    "badge": "Last 12 months · official GitHub calendar",
     "legendLess": "Less",
     "legendMore": "More",
     "summary": "contributions",

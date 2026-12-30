@@ -17,46 +17,46 @@
 </picture></a>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=9169ee8c">
-<img src="assets/about-light.svg?v=9169ee8c" width="100%" alt="About Ujwal Tatavarthi — what I build">
+<source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=dcfe23e1">
+<img src="assets/about-light.svg?v=dcfe23e1" width="100%" alt="About Ujwal Tatavarthi — what I build">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=163844a3">
-<img src="assets/stack-light.svg?v=163844a3" width="100%" alt="Technology stack — 32 tools across 8 domains">
+<source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg?v=37722b1b">
+<img src="assets/stack-light.svg?v=37722b1b" width="100%" alt="Technology stack — 32 tools across 8 domains">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/project-openquantumn-dark.svg?v=6f08786e">
-<img src="assets/project-openquantumn-light.svg?v=6f08786e" width="49%" alt="OpenQuantumn — project showcase">
+<source media="(prefers-color-scheme: dark)" srcset="assets/project-openquantumn-dark.svg?v=a3c2bafd">
+<img src="assets/project-openquantumn-light.svg?v=a3c2bafd" width="49%" alt="OpenQuantumn — project showcase">
 </picture>&nbsp;<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/project-vicsek-jeffery-koopman-dark.svg?v=82cde650">
-<img src="assets/project-vicsek-jeffery-koopman-light.svg?v=82cde650" width="49%" alt="Vicsek-Jeffery-Koopman — project showcase">
+<source media="(prefers-color-scheme: dark)" srcset="assets/project-vicsek-jeffery-koopman-dark.svg?v=a675ec14">
+<img src="assets/project-vicsek-jeffery-koopman-light.svg?v=a675ec14" width="49%" alt="Vicsek-Jeffery-Koopman — project showcase">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/project-multi-agent-paper-review-system-dark.svg?v=435ba381">
-<img src="assets/project-multi-agent-paper-review-system-light.svg?v=435ba381" width="100%" alt="Multi-Agent-Paper-Review-System — project showcase">
+<source media="(prefers-color-scheme: dark)" srcset="assets/project-multi-agent-paper-review-system-dark.svg?v=8d09645c">
+<img src="assets/project-multi-agent-paper-review-system-light.svg?v=8d09645c" width="100%" alt="Multi-Agent-Paper-Review-System — project showcase">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=16c0c002">
-<img src="assets/stats-light.svg?v=16c0c002" width="100%" alt="GitHub activity dashboard — contributions, owned public repositories, stars and followers">
+<source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=e6bdf778">
+<img src="assets/stats-light.svg?v=e6bdf778" width="100%" alt="GitHub activity dashboard — contributions, owned public repositories, stars and followers">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=2d5c2f6d">
-<img src="assets/languages-light.svg?v=2d5c2f6d" width="100%" alt="Top programming languages by bytes in owned, non-fork, public repositories">
+<source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=1035451b">
+<img src="assets/languages-light.svg?v=1035451b" width="100%" alt="Top programming languages by bytes in owned, non-fork, public repositories">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=41c133e1">
-<img src="assets/streak-light.svg?v=41c133e1" width="100%" alt="Contribution streak for the last 12 months">
+<source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=78422d93">
+<img src="assets/streak-light.svg?v=78422d93" width="100%" alt="Contribution streak for the last 12 months">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=68d10978">
-<img src="assets/contributions-light.svg?v=68d10978" width="100%" alt="Contribution graph for the last 12 months with an animated Pac-Man arcade overlay">
+<source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=85c8280d">
+<img src="assets/contributions-light.svg?v=85c8280d" width="100%" alt="Contribution graph for the last 12 months with an animated Pac-Man arcade overlay">
 </picture>
 
 <picture>
