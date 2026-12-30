@@ -119,7 +119,7 @@ const FORBIDDEN_TAGS = [
 
 const FIXED_SIZE = {
   hero: [840, 340],
-  about: [840, 362],
+  about: [840, 252],
   'social-github': [272, 68],
   'social-linkedin': [272, 68],
   'social-email': [272, 68],
@@ -174,13 +174,8 @@ check(
 );
 check('about quote matches the exact supplied sentence', config.about.quote === EXPECTED_ABOUT);
 check('about rendered lines rebuild the exact sentence', config.about.lines.join(' ') === EXPECTED_ABOUT);
-check(
-  'education includes degree, specialization, institution and 2029',
-  /B\.Tech in Artificial Intelligence and Data Science/.test(config.about.education.degree) &&
-    /Quantum Technologies/.test(config.about.education.specialization) &&
-    config.about.education.institution === 'Amrita Vishwa Vidyapeetham' &&
-    /2029/.test(config.about.education.graduation),
-);
+check('about has no education strip block', !('education' in config.about));
+check('trophies section is removed from config', !('trophies' in config));
 check(
   'theme tokens match the specified dark/light values',
   Object.entries(EXPECTED_THEME).every(([themeName, expected]) =>
@@ -248,8 +243,13 @@ check(
         !('description' in p) &&
         !('tags' in p) &&
         !('metrics' in p) &&
+        !('eyebrow' in p) &&
         (p.private ? p.linkEnabled === false : true),
     ),
+  );
+  check(
+    'project cards carry no private/public status label config',
+    !('privateLabel' in config.projects) && !('publicLabel' in config.projects),
   );
 }
 
@@ -438,11 +438,10 @@ group('content');
     const about = assets.get(`about-${t}`);
     check(`about-${t}: exact About sentence present as visible text`, flattenVisibleText(about).includes(EXPECTED_ABOUT));
     check(
-      `about-${t}: education strip shows degree, specialization, institution, 2029`,
-      flattenVisibleText(about).includes('B.Tech in Artificial Intelligence and Data Science') &&
-        flattenVisibleText(about).includes('Specialization in Quantum Technologies') &&
-        flattenVisibleText(about).includes('Amrita Vishwa Vidyapeetham') &&
-        flattenVisibleText(about).includes('Expected graduation · 2029'),
+      `about-${t}: education strip is not rendered`,
+      !flattenVisibleText(about).includes('B.Tech in Artificial Intelligence') &&
+        !flattenVisibleText(about).includes('Amrita Vishwa Vidyapeetham') &&
+        !flattenVisibleText(about).includes('Expected graduation'),
     );
   }
 
@@ -452,8 +451,16 @@ group('content');
     if (!isPrivate) continue;
     for (const t of ['light', 'dark']) {
       const svg = assets.get(`project-${project.id}-${t}`);
+      const visible = flattenVisibleText(svg);
       check(`project-${project.id}-${t}: title present`, svg.includes(project.title));
-      check(`project-${project.id}-${t}: shows "Private · Coming soon" status`, hasText(svg, 'Private · Coming soon'));
+      check(
+        `project-${project.id}-${t}: no "Private · Coming soon" status pill`,
+        !hasText(svg, 'Private · Coming soon') && !visible.includes('Private · Coming soon'),
+      );
+      check(
+        `project-${project.id}-${t}: no "SELECTED PROJECT" label`,
+        !visible.toUpperCase().includes('SELECTED PROJECT'),
+      );
       check(`project-${project.id}-${t}: no anchor element`, !/<a\b/i.test(svg));
       check(
         `project-${project.id}-${t}: no repository URL or github.com reference`,
@@ -559,16 +566,6 @@ check('snapshot source is an official GitHub source', /^github-/.test(snapshot.s
     check(`streak-${t}: current streak matches snapshot`, streakSvg.includes(`current streak ${m.currentStreak} days`));
     check(`streak-${t}: longest streak matches snapshot`, streakSvg.includes(`longest streak ${m.longestStreak} days`));
 
-    const trophySvg = assets.get(`trophies-${t}`);
-    const earnedCount = config.trophies.items.filter((trophy) => (m[trophy.metric] ?? 0) >= trophy.threshold).length;
-    const earnedChips = (trophySvg.match(/>EARNED</g) || []).length;
-    const lockedChips = (trophySvg.match(/>LOCKED</g) || []).length;
-    check(`trophies-${t}: earned count matches snapshot metrics`, earnedChips === earnedCount, `${earnedChips} vs ${earnedCount}`);
-    check(`trophies-${t}: locked count is the remainder`, lockedChips === config.trophies.items.length - earnedCount);
-    for (const trophy of config.trophies.items) {
-      check(`trophies-${t}: "${trophy.name}" and criterion shown`, hasText(trophySvg, trophy.name) && hasText(trophySvg, trophy.criterion));
-    }
-
     const contrib = assets.get(`contributions-${t}`);
     check(`contributions-${t}: summary matches snapshot`, contrib.includes(`${fmt.format(m.contributions12mo)} contributions · ${fmt.format(m.activeDays)} active days`));
     const cellCount = (contrib.match(/<rect /g) || []).length;
@@ -628,7 +625,7 @@ group('readme');
 
   // Widths
   const widthOf = (name) => pictures.find((p) => p.light.includes(`/${name}-light.svg`))?.width;
-  check('hero/about/stack/graphs use 100% width', ['hero', 'about', 'stack', 'stats', 'languages', 'streak', 'trophies', 'contributions', 'footer', 'project-multi-agent-paper-review-system'].every((n) => widthOf(n) === '100%'));
+  check('hero/about/stack/graphs use 100% width', ['hero', 'about', 'stack', 'stats', 'languages', 'streak', 'contributions', 'footer', 'project-multi-agent-paper-review-system'].every((n) => widthOf(n) === '100%'));
   check('social buttons are 32.3% wide', config.socials.every((s) => widthOf(`social-${s.id}`) === '32.3%'));
   check('two small project cards are 49% wide', widthOf('project-openquantumn') === '49%' && widthOf('project-vicsek-jeffery-koopman') === '49%');
   check('CTA buttons are 36% wide', widthOf('button-contact') === '36%' && widthOf('button-repositories') === '36%');

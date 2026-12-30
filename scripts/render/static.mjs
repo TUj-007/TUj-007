@@ -229,7 +229,7 @@ export async function socialSection(social, config, theme) {
 
 export async function aboutSection(config, theme) {
   const w = W;
-  const h = 362;
+  const h = 252;
   const p = theme.primary;
   const v = theme.violet;
   const c = theme.cyan;
@@ -262,10 +262,6 @@ export async function aboutSection(config, theme) {
       })
       .join('')}</text>`;
 
-  const education = config.about.education;
-  const stripY = 252;
-  const stripH = 78;
-
   const body = [
     surfacePlate(w, h, theme, prefix),
     `<g clip-path="url(#about-card-clip)">`,
@@ -282,36 +278,6 @@ export async function aboutSection(config, theme) {
     text(32, 92, config.about.title, { size: 28, fill: theme.text, weight: 600, display: true, spacing: -0.5 }),
     `</g>`,
     `<g class="rise" style="animation-delay:.16s">${quote}</g>`,
-    line(32, 237, 808, 237, { stroke: theme.borderSoft, sw: 1 }),
-    `<g class="rise" style="animation-delay:.26s">`,
-    rect(32, stripY, 776, stripH, {
-      rx: 22,
-      fill: theme.name === 'dark' ? rgba(theme.raised, 0.58) : rgba(theme.raised, 0.64),
-      stroke: theme.borderSoft,
-      sw: 1,
-    }),
-    rect(52, stripY + 19, 40, 40, {
-      rx: 13,
-      fill: rgba(p, theme.name === 'dark' ? 0.17 : 0.1),
-      stroke: rgba(p, theme.name === 'dark' ? 0.28 : 0.18),
-      sw: 1,
-    }),
-    renderIcon('ui:graduation-cap', 62, stripY + 29, 20, theme.name === 'dark' ? c : p),
-    text(104, stripY + 22, education.label.toUpperCase(), { size: 9.2, fill: theme.muted, weight: 700, spacing: 1.5 }),
-    text(104, stripY + 42, education.degree, { size: 13.2, fill: theme.text, weight: 600 }),
-    text(104, stripY + 61, education.specialization, { size: 10.8, fill: theme.muted, weight: 500 }),
-    line(491, stripY + 17, 491, stripY + 61, { stroke: theme.border, sw: 1 }),
-    rect(507, stripY + 19, 40, 40, {
-      rx: 13,
-      fill: rgba(v, theme.name === 'dark' ? 0.17 : 0.09),
-      stroke: rgba(v, theme.name === 'dark' ? 0.28 : 0.18),
-      sw: 1,
-    }),
-    renderIcon('ui:landmark', 517, stripY + 29, 20, theme.name === 'dark' ? v : theme.violet),
-    text(559, stripY + 22, 'INSTITUTION', { size: 9.2, fill: theme.muted, weight: 700, spacing: 1.5 }),
-    text(559, stripY + 42, education.institution, { size: 13.2, fill: theme.text, weight: 600 }),
-    text(559, stripY + 61, education.graduation, { size: 10.8, fill: theme.muted, weight: 500 }),
-    `</g>`,
     `<g class="twinkle" style="animation-delay:1.2s">${sparkle(752, 118, 7, c, 0.65)}</g>`,
   ].join('\n');
 
@@ -319,7 +285,7 @@ export async function aboutSection(config, theme) {
     width: w,
     height: h,
     title: 'About Ujwal Tatavarthi',
-    desc: `${config.about.quote}. ${education.degree}, ${education.specialization}, ${education.institution}. ${education.graduation}.`,
+    desc: config.about.quote,
     defs,
     body,
     theme,
@@ -558,8 +524,6 @@ export async function projectSection(project, config, theme) {
   const [accentA, accentB] = accentPair(theme, project.accent);
   const prefix = `project-${project.id}`;
   const linked = Boolean(project.linkEnabled && !project.private);
-  const statusLabel = linked ? config.projects.publicLabel : config.projects.privateLabel;
-  const statusIcon = linked ? 'ui:arrow-up-right' : 'ui:lock';
 
   const defs = [
     surfaceDefs(theme, accentA, prefix),
@@ -583,18 +547,6 @@ export async function projectSection(project, config, theme) {
   const motifCx = wide ? 676 : 314;
   const motifCy = 94;
 
-  const status = pill(24, 24, statusLabel, {
-    icon: statusIcon,
-    height: 28,
-    size: 10.5,
-    padX: 11,
-    weight: 650,
-    fill: rgba(accentA, theme.name === 'dark' ? 0.16 : 0.1),
-    stroke: rgba(accentA, theme.name === 'dark' ? 0.42 : 0.3),
-    textFill: theme.name === 'dark' ? accentB : accentA,
-    iconColor: theme.name === 'dark' ? accentB : accentA,
-  });
-
   const body = [
     surfacePlate(w, h, theme, prefix, 28),
     `<g clip-path="url(#${prefix}-clip)">`,
@@ -603,14 +555,7 @@ export async function projectSection(project, config, theme) {
     projectMotif(project, theme, w, h, accentA, accentB),
     rect(0, 0, w, 3, { fill: `url(#${prefix}-line)`, opacity: 0.9 }),
     `</g>`,
-    `<g class="rise" style="animation-delay:.06s">${status.svg}</g>`,
-    `<g class="rise" style="animation-delay:.14s">`,
-    text(26, h - 67, project.eyebrow, {
-      size: 10.2,
-      fill: theme.name === 'dark' ? accentB : accentA,
-      weight: 700,
-      spacing: 1.6,
-    }),
+    `<g class="rise" style="animation-delay:.12s">`,
     text(26, h - 28, project.title, {
       size: titleSize,
       fill: theme.text,
@@ -624,10 +569,10 @@ export async function projectSection(project, config, theme) {
   return svgDocument({
     width: w,
     height: h,
-    title: `${project.title} — ${linked ? 'public project' : 'private project, coming soon'}`,
+    title: project.title,
     desc: linked
       ? `${project.title}, a public project by ${config.name}.`
-      : `${project.title}, a selected project by ${config.name}. Currently private, coming soon.`,
+      : `${project.title}, a project by ${config.name}.`,
     defs,
     body,
     theme,

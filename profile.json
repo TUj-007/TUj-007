@@ -39,14 +39,7 @@
       "Creating Agentic AI, Scientific Computing,",
       "and Machine Learning products and also do",
       "Quantum Visualisation, Physics simulations"
-    ],
-    "education": {
-      "label": "Currently pursuing",
-      "degree": "B.Tech in Artificial Intelligence and Data Science",
-      "specialization": "Specialization in Quantum Technologies",
-      "institution": "Amrita Vishwa Vidyapeetham",
-      "graduation": "Expected graduation · 2029"
-    }
+    ]
   },
   "stack": {
     "eyebrow": "TOOLKIT / 02",
@@ -130,13 +123,10 @@
   "projects": {
     "eyebrow": "SELECTED WORK / 03",
     "title": "Featured projects",
-    "privateLabel": "Private · Coming soon",
-    "publicLabel": "Public · View repository",
     "items": [
       {
         "id": "openquantumn",
         "title": "OpenQuantumn",
-        "eyebrow": "SELECTED PROJECT 01",
         "repository": "TUj-007/OpenQuantumn",
         "private": true,
         "linkEnabled": false,
@@ -146,7 +136,6 @@
       {
         "id": "vicsek-jeffery-koopman",
         "title": "Vicsek-Jeffery-Koopman",
-        "eyebrow": "SELECTED PROJECT 02",
         "repository": "TUj-007/Vicsek-Jeffery-Koopman",
         "private": true,
         "linkEnabled": false,
@@ -156,7 +145,6 @@
       {
         "id": "multi-agent-paper-review-system",
         "title": "Multi-Agent-Paper-Review-System",
-        "eyebrow": "SELECTED PROJECT 03",
         "repository": "TUj-007/Multi-Agent-Paper-Review-System",
         "private": true,
         "linkEnabled": false,
@@ -201,21 +189,6 @@
     },
     "unit": "days",
     "note": "Current day stays open until it ends · window"
-  },
-  "trophies": {
-    "eyebrow": "TROPHIES / PUBLIC METRICS",
-    "title": "Milestone cabinet",
-    "badge": "Thresholds from public GitHub data",
-    "items": [
-      { "id": "first-repo", "name": "First Repo", "metric": "ownedPublicRepos", "threshold": 1, "criterion": "1+ owned public repo" },
-      { "id": "repo-builder", "name": "Repo Builder", "metric": "ownedPublicRepos", "threshold": 5, "criterion": "5+ owned public repos" },
-      { "id": "contributor", "name": "Contributor", "metric": "contributions12mo", "threshold": 50, "criterion": "50+ contributions / 12 mo" },
-      { "id": "streak-starter", "name": "Streak Starter", "metric": "longestStreak", "threshold": 7, "criterion": "7-day longest streak" },
-      { "id": "streak-master", "name": "Streak Master", "metric": "longestStreak", "threshold": 30, "criterion": "30-day longest streak" },
-      { "id": "connected", "name": "Connected", "metric": "followers", "threshold": 5, "criterion": "5+ followers" },
-      { "id": "first-star", "name": "First Star", "metric": "stars", "threshold": 1, "criterion": "1+ star earned" },
-      { "id": "stargazer", "name": "Stargazer", "metric": "stars", "threshold": 10, "criterion": "10+ stars earned" }
-    ]
   },
   "contributions": {
     "eyebrow": "CONTRIBUTIONS / LIVE",

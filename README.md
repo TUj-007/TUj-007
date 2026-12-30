@@ -17,8 +17,8 @@
 </picture></a>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=2df259a0">
-<img src="assets/about-light.svg?v=2df259a0" width="100%" alt="About Ujwal Tatavarthi — education and focus">
+<source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=9169ee8c">
+<img src="assets/about-light.svg?v=9169ee8c" width="100%" alt="About Ujwal Tatavarthi — what I build">
 </picture>
 
 <picture>
@@ -27,16 +27,16 @@
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/project-openquantumn-dark.svg?v=08e450a6">
-<img src="assets/project-openquantumn-light.svg?v=08e450a6" width="49%" alt="OpenQuantumn — private project, coming soon">
+<source media="(prefers-color-scheme: dark)" srcset="assets/project-openquantumn-dark.svg?v=6f08786e">
+<img src="assets/project-openquantumn-light.svg?v=6f08786e" width="49%" alt="OpenQuantumn — project showcase">
 </picture>&nbsp;<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/project-vicsek-jeffery-koopman-dark.svg?v=f274fc76">
-<img src="assets/project-vicsek-jeffery-koopman-light.svg?v=f274fc76" width="49%" alt="Vicsek-Jeffery-Koopman — private project, coming soon">
+<source media="(prefers-color-scheme: dark)" srcset="assets/project-vicsek-jeffery-koopman-dark.svg?v=82cde650">
+<img src="assets/project-vicsek-jeffery-koopman-light.svg?v=82cde650" width="49%" alt="Vicsek-Jeffery-Koopman — project showcase">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/project-multi-agent-paper-review-system-dark.svg?v=bace198a">
-<img src="assets/project-multi-agent-paper-review-system-light.svg?v=bace198a" width="100%" alt="Multi-Agent-Paper-Review-System — private project, coming soon">
+<source media="(prefers-color-scheme: dark)" srcset="assets/project-multi-agent-paper-review-system-dark.svg?v=435ba381">
+<img src="assets/project-multi-agent-paper-review-system-light.svg?v=435ba381" width="100%" alt="Multi-Agent-Paper-Review-System — project showcase">
 </picture>
 
 <picture>
@@ -52,11 +52,6 @@
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=41c133e1">
 <img src="assets/streak-light.svg?v=41c133e1" width="100%" alt="Contribution streak for the last 12 months">
-</picture>
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/trophies-dark.svg?v=603f8eda">
-<img src="assets/trophies-light.svg?v=603f8eda" width="100%" alt="Milestone cabinet earned from public GitHub metrics">
 </picture>
 
 <picture>

@@ -12,7 +12,7 @@ export function staticAssetNames(config) {
   ];
 }
 
-export const LIVE_ASSET_NAMES = ['stats', 'languages', 'streak', 'trophies', 'contributions'];
+export const LIVE_ASSET_NAMES = ['stats', 'languages', 'streak', 'contributions'];
 
 export const UI_ICONS = [
   'cpu',

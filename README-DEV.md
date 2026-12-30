@@ -1,8 +1,8 @@
 # Profile generator — developer notes
 
 The profile `README.md` and every SVG in `assets/` are generated. Edit
-`profile.json` (content, theme, thresholds, project flags) or the code under
-`scripts/`, then rebuild. Do not hand-edit generated files.
+`profile.json` (content, theme, project flags) or the code under `scripts/`,
+then rebuild. Do not hand-edit generated files.
 
 ## Quick start
 
@@ -41,16 +41,16 @@ Each entry in `profile.json` → `projects.items` stores `private`,
 `linkEnabled` is `false`:
 
 - the README does not wrap the card in an anchor,
-- the SVG shows only the title, abstract artwork and `Private · Coming soon`,
+- the SVG shows only the title and abstract artwork,
 - the repository URL is never written to the README or SVGs.
 
-Set `private: false` and `linkEnabled: true` to render the public status pill
-and wrap that card in its repository link on the next build. `npm run
-validate` enforces these rules for every non-public project.
+Set `private: false` and `linkEnabled: true` to wrap that card in its
+repository link on the next build. `npm run validate` enforces these rules for
+every non-public project.
 
 ## Layout
 
-- `profile.json` — content, links, theme tokens, stack icons, trophy thresholds, project config.
+- `profile.json` — content, links, theme tokens, stack icons, project config.
 - `scripts/build.mjs` — orchestrates live/cached data, rendering, README generation and minimal writes.
 - `scripts/data/github.mjs` — public REST + official contribution calendar client and metric math.
 - `scripts/render/` — SVG helpers (`svg.mjs`), theme (`theme.mjs`), embedded font subsets (`fonts.mjs`), icons (`icons.mjs`), static sections (`static.mjs`), live sections (`live.mjs`), README template (`readme.mjs`).
@@ -69,7 +69,6 @@ validate` enforces these rules for every non-public project.
 - **Owned public repos**: owned, non-fork, non-private repositories only.
 - **Stars**: stars summed across those owned public repositories.
 - **Languages**: GitHub `/languages` byte counts summed across those repositories; top 7 by bytes, remainder grouped as `Other`.
-- **Trophies**: deterministic thresholds from `profile.json`; each tile shows its criterion, progress and earned/locked status.
 
 ## Licences
 

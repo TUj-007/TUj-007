@@ -26,7 +26,6 @@ import {
   languagesSection,
   statsSection,
   streakSection,
-  trophiesSection,
 } from './render/live.mjs';
 import { buildThemes } from './render/theme.mjs';
 
@@ -114,7 +113,6 @@ async function main() {
     assets.set(`stats-${themeName}`, await statsSection(config, snapshot, theme));
     assets.set(`languages-${themeName}`, await languagesSection(config, snapshot, theme));
     assets.set(`streak-${themeName}`, await streakSection(config, snapshot, theme));
-    assets.set(`trophies-${themeName}`, await trophiesSection(config, snapshot, theme));
     assets.set(`contributions-${themeName}`, await contributionsSection(config, snapshot, theme));
   }
 
