@@ -244,7 +244,7 @@ export async function aboutSection(config, theme) {
   ].join('');
 
   const lines = config.about.lines;
-  const y0 = 137;
+  const y0 = 124;
   const lead = 38;
   const quote =
     `<text x="76" y="${y0}" font-size="26.5" font-weight="500" fill="${theme.text}" class="display" letter-spacing="-0.3">` +
@@ -272,10 +272,9 @@ export async function aboutSection(config, theme) {
     circle(806, 44, 92, { fill: 'none', stroke: rgba(v, 0.1), sw: 1 }),
     `</g>`,
     `</g>`,
-    text(31, 155, '“', { size: 108, fill: rgba(p, theme.name === 'dark' ? 0.34 : 0.22), weight: 600, display: true }),
+    text(31, 142, '“', { size: 108, fill: rgba(p, theme.name === 'dark' ? 0.34 : 0.22), weight: 600, display: true }),
     `<g class="rise" style="animation-delay:.08s">`,
-    text(32, 62, config.about.eyebrow, { size: 10.5, fill: p, weight: 700, spacing: 1.7 }),
-    text(32, 92, config.about.title, { size: 28, fill: theme.text, weight: 600, display: true, spacing: -0.5 }),
+    text(32, 77, config.about.title, { size: 28, fill: theme.text, weight: 600, display: true, spacing: -0.5 }),
     `</g>`,
     `<g class="rise" style="animation-delay:.16s">${quote}</g>`,
     `<g class="twinkle" style="animation-delay:1.2s">${sparkle(752, 118, 7, c, 0.65)}</g>`,
@@ -299,7 +298,7 @@ export function stackLayout(config) {
   const gap = 10;
   const cols = 4;
   const rowPad = 8;
-  const headerBottom = 112;
+  const headerBottom = 96;
   let y = headerBottom;
   const rows = [];
   config.stack.categories.forEach((cat, index) => {
@@ -326,23 +325,7 @@ export async function stackSection(config, theme) {
   // Heading
   body.push(
     `<g class="rise" style="animation-delay:.04s">`,
-    rect(32, 38, 18, 3, { rx: 1.5, fill: p }),
-    text(58, 42.5, config.stack.eyebrow, { size: 10.5, fill: p, weight: 700, spacing: 1.7 }),
-    text(32, 80, config.stack.title, { size: 28, fill: theme.text, weight: 600, display: true, spacing: -0.5 }),
-    `</g>`,
-  );
-  const badge = config.stack.subtitle;
-  const bw = Math.ceil(estimateTextWidth(badge, 10.5, 0.54) + 28);
-  const bx = 808 - bw;
-  body.push(
-    `<g class="fade" style="animation-delay:.15s">`,
-    rect(bx, 53, bw, 28, {
-      rx: 14,
-      fill: theme.name === 'dark' ? rgba(p, 0.11) : rgba(p, 0.08),
-      stroke: rgba(p, theme.name === 'dark' ? 0.3 : 0.22),
-      sw: 1,
-    }),
-    text(bx + 14, 71, badge, { size: 10.5, fill: theme.muted, weight: 600 }),
+    text(32, 70, config.stack.title, { size: 28, fill: theme.text, weight: 600, display: true, spacing: -0.5 }),
     `</g>`,
   );
 
@@ -405,7 +388,7 @@ export async function stackSection(config, theme) {
     width: w,
     height: h,
     title: config.stack.title,
-    desc: `${config.stack.subtitle}: ${config.stack.categories
+    desc: `${config.stack.title}: ${config.stack.categories
       .map((c) => `${c.title}: ${c.items.map((i) => i.label).join(', ')}`)
       .join('. ')}.`,
     defs,
@@ -528,7 +511,6 @@ export async function projectSection(project, config, theme) {
   const defs = [
     surfaceDefs(theme, accentA, prefix),
     `<clipPath id="${prefix}-clip"><rect width="${w}" height="${h}" rx="28"/></clipPath>`,
-    linearGradient(`${prefix}-line`, [[0, accentA], [1, accentB]], { x1: 0, y1: 0, x2: 1, y2: 0 }),
     radialGradient(`${prefix}-orb`, [
       [0, accentA, theme.name === 'dark' ? 0.3 : 0.16],
       [0.6, accentA, 0.04],
@@ -553,7 +535,6 @@ export async function projectSection(project, config, theme) {
     rect(0, 0, w, h, { fill: `url(#${prefix}-grid)`, opacity: theme.name === 'dark' ? 0.24 : 0.32 }),
     circle(motifCx, motifCy, 150, { fill: `url(#${prefix}-glow)` }),
     projectMotif(project, theme, w, h, accentA, accentB),
-    rect(0, 0, w, 3, { fill: `url(#${prefix}-line)`, opacity: 0.9 }),
     `</g>`,
     `<g class="rise" style="animation-delay:.12s">`,
     text(26, h - 28, project.title, {

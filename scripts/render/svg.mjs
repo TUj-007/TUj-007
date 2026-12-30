@@ -188,35 +188,14 @@ export function surfacePlate(w, h, theme, prefix = 'surface', rx = 32) {
   );
 }
 
-export function sectionHeading({ eyebrow, title, badge, theme, x = 32, y = 76 }) {
-  let out = '';
-  out += rect(x, y - 40, 18, 3, { rx: 1.5, fill: theme.primary });
-  out += text(x + 26, y - 35.5, eyebrow, {
-    size: 10.5,
-    fill: theme.primary,
-    weight: 700,
-    spacing: 1.7,
-  });
-  out += text(x, y + 2, title, {
+export function sectionHeading({ title, theme, x = 32, y = 76 }) {
+  return text(x, y - 10, title, {
     size: 28,
     fill: theme.text,
     weight: 600,
     display: true,
     spacing: -0.5,
   });
-  if (badge) {
-    const w = Math.ceil(estimateTextWidth(badge, 10.5, 0.54) + 28);
-    const bx = x + (840 - x * 2) - w;
-    out += rect(bx, y - 25, w, 28, {
-      rx: 14,
-      fill: theme.name === 'dark' ? rgba(theme.primary, 0.11) : rgba(theme.primary, 0.08),
-      stroke: rgba(theme.primary, theme.name === 'dark' ? 0.3 : 0.22),
-      sw: 1,
-    });
-    out += circle(bx + 14, y - 11, 2.5, { fill: theme.cyan });
-    out += text(bx + 22, y - 7, badge, { size: 10.5, fill: theme.muted, weight: 600 });
-  }
-  return out;
 }
 
 export function pill(x, y, label, opts = {}) {
