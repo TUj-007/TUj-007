@@ -40,23 +40,23 @@
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=9db1f318">
-<img src="assets/stats-light.svg?v=9db1f318" width="100%" alt="GitHub activity dashboard — contributions, owned public repositories, stars and followers">
+<source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=61bc2203">
+<img src="assets/stats-light.svg?v=61bc2203" width="100%" alt="GitHub activity dashboard — contributions, owned public repositories, stars and followers">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=ae3827f7">
-<img src="assets/languages-light.svg?v=ae3827f7" width="100%" alt="Top programming languages by bytes in owned, non-fork, public repositories">
+<source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg?v=72956e41">
+<img src="assets/languages-light.svg?v=72956e41" width="100%" alt="Top programming languages by bytes in owned, non-fork, public repositories">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=bc3e0596">
-<img src="assets/streak-light.svg?v=bc3e0596" width="100%" alt="Contribution streak for the last 12 months">
+<source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=8d13eac7">
+<img src="assets/streak-light.svg?v=8d13eac7" width="100%" alt="Contribution streak for the last 12 months">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=f3a74b3f">
-<img src="assets/contributions-light.svg?v=f3a74b3f" width="100%" alt="Contribution graph for the last 12 months with an animated Pac-Man arcade overlay">
+<source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=492257c9">
+<img src="assets/contributions-light.svg?v=492257c9" width="100%" alt="Contribution graph for the last 12 months with an animated Pac-Man arcade overlay">
 </picture>
 
 <picture>
