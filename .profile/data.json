@@ -4,7 +4,7 @@
   "source": "github-graphql",
   "calendar": {
     "start": "2025-12-28",
-    "end": "2026-12-31",
+    "end": "2027-01-01",
     "weeks": [
       {
         "days": [
@@ -2060,6 +2060,11 @@
             "date": "2026-12-31",
             "count": 0,
             "weekday": 4
+          },
+          {
+            "date": "2027-01-01",
+            "count": 0,
+            "weekday": 5
           }
         ]
       }
@@ -2071,7 +2076,7 @@
     "followers": 6,
     "contributions12mo": 98,
     "activeDays": 36,
-    "currentStreak": 1,
+    "currentStreak": 0,
     "longestStreak": 5
   },
   "languages": {

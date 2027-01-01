@@ -50,13 +50,13 @@
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=8d13eac7">
-<img src="assets/streak-light.svg?v=8d13eac7" width="100%" alt="Contribution streak for the last 12 months">
+<source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg?v=910cd59d">
+<img src="assets/streak-light.svg?v=910cd59d" width="100%" alt="Contribution streak for the last 12 months">
 </picture>
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=492257c9">
-<img src="assets/contributions-light.svg?v=492257c9" width="100%" alt="Contribution graph for the last 12 months with an animated Pac-Man arcade overlay">
+<source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=ff28309e">
+<img src="assets/contributions-light.svg?v=ff28309e" width="100%" alt="Contribution graph for the last 12 months with an animated Pac-Man arcade overlay">
 </picture>
 
 <picture>
